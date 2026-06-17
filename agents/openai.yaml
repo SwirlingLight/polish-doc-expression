@@ -1,0 +1,4 @@
+interface:
+  display_name: "文档表达润色"
+  short_description: "保留原结构，优化中文业务文档的表达与逻辑"
+  default_prompt: "Use $polish-doc-expression to polish this Chinese business document without changing its structure."
